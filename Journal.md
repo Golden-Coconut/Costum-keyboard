@@ -1,4 +1,4 @@
-# MY costum keyboaed journal
+# MY costum keyboard journal
 
 # DAY 1
 I already worked on that. Im currently like 3 DAYS into this but totaly forgot to make the journal >_<
