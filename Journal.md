@@ -25,3 +25,8 @@ Today I startet witch the key boards case I used https://www.keyboard-layout-edi
 this is were I am so faer I chose to make a gasket mounted keyboard with an aluminum case and a polycarbonate switch platte 
 beacaus the switch platte tool is not made for creating gasket mounted plates I have to add the latches manually.
 With the research and help of this video https://youtu.be/7azQkSu0m_U?si=1pd_5SdlrQWoFUio from Joe Scotto it took me about 3 hours to make this.
+
+# DAY 5
+Today I work on the keyboard case and its a nightmare for me because the cad programs like fusion 360 or oneshaper I don't know how to use them and I tried but it isn working or I don't know how it work. so I stumble on shaper 3d. so it work better for me I understand it but there are some stuff that I joust don get why they are like this. but hard work pays off. I'm still not finished with the case but close to the end.I desided to make a gasket mounted key board.
+<img width="1440" height="823" alt="key bord cse" src="https://github.com/user-attachments/assets/aaeef02f-b2bd-4c74-ace0-2a8c046418c9" />
+Todays total work time was 3h
